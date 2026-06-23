@@ -1,0 +1,67 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.home-title {
+  font-size: 2rem;
+  color: #1a1a2e;
+}
+
+.home-subtitle {
+  color: #4a5568;
+  font-size: 1.05rem;
+}
+
+.status-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.status-card-title {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #2d3748;
+}
+
+.status-loading {
+  color: #718096;
+}
+
+.status-error {
+  color: #c53030;
+  font-weight: 500;
+}
+
+.status-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.status-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.status-list li:last-child {
+  border-bottom: none;
+}
+
+.status-ok {
+  color: #276749;
+  font-weight: 600;
+}
+
+.home-note {
+  font-size: 0.9rem;
+  color: #718096;
+  font-style: italic;
+}

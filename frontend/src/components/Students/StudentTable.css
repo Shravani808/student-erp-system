@@ -1,0 +1,92 @@
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.student-table th,
+.student-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.student-table th {
+  background: #f7fafc;
+  font-weight: 600;
+  color: #2d3748;
+  white-space: nowrap;
+}
+
+.student-table tbody tr:hover {
+  background: #f7fafc;
+}
+
+.student-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-actions {
+  display: flex;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.table-btn {
+  padding: 0.35rem 0.75rem;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: none;
+}
+
+.table-btn-view {
+  background: #faf5ff;
+  color: #6b46c1;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.table-btn-view:hover {
+  background: #e9d8fd;
+}
+
+.table-btn-edit {
+  background: #ebf8ff;
+  color: #2b6cb0;
+}
+
+.table-btn-edit:hover {
+  background: #bee3f8;
+}
+
+.table-btn-delete {
+  background: #fff5f5;
+  color: #c53030;
+}
+
+.table-btn-delete:hover:not(:disabled) {
+  background: #fed7d7;
+}
+
+.table-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.table-empty {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 2.5rem;
+  text-align: center;
+  color: #718096;
+}

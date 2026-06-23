@@ -1,0 +1,23 @@
+.student-marks-page { display: flex; flex-direction: column; gap: 1.25rem; }
+.student-marks-back { color: #2b6cb0; font-weight: 600; font-size: 0.9rem; }
+.student-marks-title { font-size: 1.75rem; color: #1a1a2e; }
+.student-marks-loading, .student-marks-empty { color: #718096; padding: 1rem 0; }
+.marks-summary-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; }
+.marks-summary-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.15rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.marks-summary-grade { border-left: 4px solid #805ad5; }
+.marks-summary-label { font-size: 0.8rem; font-weight: 600; color: #718096; text-transform: uppercase; }
+.marks-summary-value { font-size: 1.75rem; font-weight: 700; color: #1a1a2e; }
+.student-marks-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.25rem; }
+.student-marks-card h2 { font-size: 1.1rem; margin-bottom: 1rem; color: #2d3748; }
+.student-marks-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.75rem; align-items: end; }
+.student-marks-form select, .student-marks-form input { padding: 0.6rem; border: 1px solid #cbd5e0; border-radius: 6px; font-size: 0.95rem; }
+.student-marks-form-actions { display: flex; gap: 0.5rem; }
+.student-marks-form button { padding: 0.6rem 1rem; background: #1a1a2e; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; }
+.student-marks-form .btn-cancel { background: #718096; }
+.student-marks-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.student-marks-table th, .student-marks-table td { padding: 0.75rem; border-bottom: 1px solid #edf2f7; text-align: left; }
+.student-marks-actions { display: flex; gap: 0.5rem; }
+.student-marks-actions button { padding: 0.35rem 0.65rem; border: 1px solid #cbd5e0; background: #fff; border-radius: 4px; cursor: pointer; font-size: 0.85rem; }
+.student-marks-actions .btn-delete { color: #c53030; border-color: #feb2b2; }
+.student-marks-page .alert-error { background: #fff5f5; color: #c53030; border: 1px solid #feb2b2; padding: 0.75rem; border-radius: 6px; }
+.student-marks-page .alert-success { background: #f0fff4; color: #276749; border: 1px solid #9ae6b4; padding: 0.75rem; border-radius: 6px; }

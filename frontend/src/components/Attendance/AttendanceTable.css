@@ -1,0 +1,91 @@
+.attendance-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.attendance-table th,
+.attendance-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.attendance-table th {
+  background: #f7fafc;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.attendance-table tbody tr:hover {
+  background: #f7fafc;
+}
+
+.attendance-select {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  margin-right: 0.5rem;
+}
+
+.attendance-marked-badge {
+  font-size: 0.75rem;
+  color: #276749;
+  background: #f0fff4;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.attendance-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.attendance-mark-btn {
+  padding: 0.4rem 0.85rem;
+  background: #1a1a2e;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.attendance-mark-btn:hover:not(:disabled) {
+  background: #2d3748;
+}
+
+.attendance-mark-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.attendance-history-link {
+  color: #2b6cb0;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.attendance-history-link:hover {
+  text-decoration: underline;
+}
+
+.attendance-empty {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 2.5rem;
+  text-align: center;
+  color: #718096;
+}

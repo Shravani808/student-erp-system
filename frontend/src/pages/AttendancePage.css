@@ -1,0 +1,141 @@
+.attendance-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.attendance-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.attendance-title {
+  font-size: 2rem;
+  color: #1a1a2e;
+}
+
+.attendance-subtitle {
+  color: #718096;
+  margin-top: 0.25rem;
+}
+
+.attendance-section-title {
+  font-size: 1.1rem;
+  color: #2d3748;
+  margin-bottom: 0.75rem;
+}
+
+.attendance-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.attendance-stat-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1.15rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.attendance-stat-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #718096;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.attendance-stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.attendance-stat-present {
+  border-left: 4px solid #38a169;
+}
+
+.attendance-stat-absent {
+  border-left: 4px solid #e53e3e;
+}
+
+.attendance-stat-percent {
+  border-left: 4px solid #3182ce;
+}
+
+.attendance-search-input {
+  width: 100%;
+  max-width: 420px;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.attendance-search-input:focus {
+  border-color: #1a1a2e;
+}
+
+.attendance-loading {
+  color: #718096;
+  padding: 1rem 0;
+}
+
+.attendance-page .alert {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.attendance-page .alert-error {
+  background: #fff5f5;
+  color: #c53030;
+  border: 1px solid #feb2b2;
+}
+
+.attendance-page .alert-success {
+  background: #f0fff4;
+  color: #276749;
+  border: 1px solid #9ae6b4;
+}
+
+.attendance-header-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.attendance-export-btn,
+.attendance-save-all-btn {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.attendance-export-btn {
+  background: #edf2f7;
+  color: #2d3748;
+  border: 1px solid #cbd5e0;
+}
+
+.attendance-save-all-btn {
+  background: #1a1a2e;
+  color: #ffffff;
+}
+
+.attendance-export-btn:disabled,
+.attendance-save-all-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
